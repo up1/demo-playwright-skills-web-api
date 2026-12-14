@@ -6,12 +6,12 @@ description: Generate Playwright UI and API tests automatically from user's requ
 ## Workflow of playwright-ui-api-test skills
 1. Receive user's requirements for the test scenario, including whether it is a UI or API test.
 2. Analyze the requirements and determine the appropriate Playwright test structure.
-3. Generate the Playwright test code following best practices for test automation.
+3. Generate the Playwright test code following best practices for test automation and use Playwright MCP
    - Web UI tests should focus on user interactions, element visibility, and page navigation (best practices for locating elements, such as using data-testid attributes and by roles).
    - API tests should focus on request and response validation, status codes, and data integrity.
 4. Provide the generated test code to the user for review and execution.
 5. Assist the user with any modifications or enhancements to the test code as needed.
-6. Validate the test results and provide feedback to the user for any necessary adjustments
+6. Validate the test results and provide feedback to the user for any necessary adjustments and use Playwright MCP
    - if test fails, try to identify the cause of the failure and suggest possible fixes or improvements to the test code until the test passes successfully.
 
 ## Project Structure with POM (Page Object Model)
